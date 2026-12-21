@@ -90,6 +90,6 @@ speciesTable = getSpeciesTable()
 # get the species specific colour from the species table for each entry and create the coloursTable
 colorsTable = pd.read_excel(speciesFile,sheet_name = "colors")
 
-colorsTable.set_index('taxon', inplace = True)
+colorsTable.set_index('taxon')
 
 st.session_state['colorsTable'] = colorsTable
