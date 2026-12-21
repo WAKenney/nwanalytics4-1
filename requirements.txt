@@ -11,3 +11,4 @@ XlsxWriter==3.1.7
 fiona==1.9.6
 pyarrow==26.0.1
 numpy==2.4.6
+rich<14
