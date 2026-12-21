@@ -55,8 +55,8 @@ def mapItFolium(mapData):
         width ='100%', height = '100%', 
         prefer_canvas=True, 
         control_scale=True,
-        tiles='OpenStreetMap',
-        attr="© OpenStreetMap contributors  "
+        tiles=''https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}',
+        attr="Tiles &copy; Esri &mdash; Source: Esri, DeLorme, NAVTEQ, USGS, Intermap, iPC, NRCAN, Esri Japan, METI, Esri China (Hong Kong), Esri (Thailand), TomTom, 2012"
         )
 
     treeMap.fit_bounds([[minLat,minLon], [maxLat,maxLon]])
