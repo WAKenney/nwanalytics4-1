@@ -55,7 +55,8 @@ def mapItFolium(mapData):
         width ='100%', height = '100%', 
         prefer_canvas=True, 
         control_scale=True,
-        tiles='OpenStreetMap'
+        tiles='OpenStreetMap',
+        attr="© OpenStreetMap contributors  "
         )
 
     treeMap.fit_bounds([[minLat,minLon], [maxLat,maxLon]])
