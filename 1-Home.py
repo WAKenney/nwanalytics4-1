@@ -17,7 +17,7 @@ titleCol1, titleCol2, titleCol3 =st.columns((1,4,1))
 title = 'nw4_splash_page.png'
 
 # Print the date and time of the last commit
-st.write("This app was last updated on October 30, 2025 at 10:38 am")
+st.write("This app was last updated on December 21 2026 @3:53")
 
 titleCol2.image(title)
 
