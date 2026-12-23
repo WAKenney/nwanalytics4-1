@@ -1,6 +1,6 @@
 import pandas as pd
 import streamlit as st
-import git
+# import git
 
 st.set_page_config(page_title="NWAnalytis 4-1")
 
@@ -17,7 +17,7 @@ titleCol1, titleCol2, titleCol3 =st.columns((1,4,1))
 title = 'nw4_splash_page.png'
 
 # Print the date and time of the last commit
-st.write("This app was last updated on December 21 2026 @3:53")
+st.write("This app was last updated on December 22 2026 @9:43")
 
 titleCol2.image(title)
 
