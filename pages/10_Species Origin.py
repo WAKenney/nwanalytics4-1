@@ -34,11 +34,11 @@ def speciesOrigin(data):
                 that have been introduced from outside the region.  This is based a series of maps documented in 
                 the "Atlas of United States Trees" by Elbert L. Little, Jr.
                 Digital versions of the maps for tree species that naturally occur in Ontario (according to Little) 
-                were downloaded.  These maps were overlaid (in a GIS) on digital maps of the Ecoregions of Ontario.  
-                Any species for which the map overlaid any given Ecoregion by more than 5% of the area of the Ecoregion 
-                was considered to be "native" to that Ecoregion. Otherwise, the species was considered to be introduced.
+                were downloaded.  These maps were overlaid (in a GIS) on digital maps of the Ecodistricts of Ontario.  
+                Any species for which the map overlaid any given Ecodistrict by more than 5% of the area of the Ecodistrict 
+                was considered to be "native" to that Ecodistrict. Otherwise, the species was considered to be introduced.
                 This approach is much more precise than simply stating if the species is native to Ontario, as is often done. [More information about Little's maps can be found here ](https://web.archive.org/web/20170127093428/https://gec.cr.usgs.gov/data/little/)
-                and [the Ecoregions map can be viewed here ](https://geohub.lio.gov.on.ca/datasets/ecoregion/explore?location=42.987702%2C-66.706064%2C8.53)
+                and the Ecodistricts map can be found at https://geohub.lio.gov.on.ca/datasets/ecodistrict/explore?location=43.694216%2C-75.835088%2C6)
                 
                 '''
             )
