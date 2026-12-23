@@ -3,7 +3,7 @@ import pandas as pd
 import geopandas as gpd
 import streamlit as st
 import datetime
-import pytz
+# import pytz
 import folium
 from streamlit_folium import folium_static
 from shapely.geometry import Point
